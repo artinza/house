@@ -1,13 +1,13 @@
 {
- "lastRun": "2026-11-27T19:46:58+00:00",
+ "lastRun": "2026-11-28T18:46:40+00:00",
  "removedCount": 0,
  "sourcesOk": [
-  "Kijiji",
-  "Western Off-Campus Housing"
+  "Kijiji"
  ],
  "errors": [
   "Liv.rent: https://www.liv.rent/rental-listings/western-university: HTTP 403",
-  "Rentals.ca: https://rentals.ca/london/2-bedroom-apartments: HTTP 403"
+  "Rentals.ca: https://rentals.ca/london/2-bedroom-apartments: HTTP 403",
+  "Western Off-Campus Housing: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)"
  ],
- "total": 515
+ "total": 568
 }
