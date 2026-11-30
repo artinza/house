@@ -1,13 +1,13 @@
 {
- "lastRun": "2026-11-29T19:06:36+00:00",
- "removedCount": 41,
+ "lastRun": "2026-11-30T23:35:42+00:00",
+ "removedCount": 44,
  "sourcesOk": [
   "Kijiji",
   "Western Off-Campus Housing"
  ],
  "errors": [
-  "Liv.rent: https://www.liv.rent/rental-listings/western-university: HTTP 404",
+  "Liv.rent: https://www.liv.rent/rental-listings/western-university: HTTP 403",
   "Rentals.ca: https://rentals.ca/london/2-bedroom-apartments: HTTP 403"
  ],
- "total": 588
+ "total": 609
 }
