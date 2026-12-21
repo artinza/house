@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-20T16:01:08+00:00",
- "removedCount": 21,
+ "lastRun": "2026-12-21T20:10:55+00:00",
+ "removedCount": 3,
  "sourcesOk": [
   "Kijiji"
  ],
@@ -9,5 +9,5 @@
   "Rentals.ca: https://rentals.ca/london/2-bedroom-apartments: HTTP 403",
   "Western Off-Campus Housing: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)"
  ],
- "total": 1014
+ "total": 1022
 }
